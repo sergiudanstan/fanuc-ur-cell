@@ -6,6 +6,13 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-24
+
+### Changed
+- Added a process overview, quick start and explicit safety/simulation boundaries to the README.
+- Updated Playwright Core to 1.66.1 and setup-node CI action to 7.2.0.
+- Assembly model, generated page and control logic unchanged.
+
 ## [0.1.0] - 2026-11-25
 
 First tagged release of the FANUC + UR5e assembly cell digital twin as published at https://sergiudanstan.github.io/fanuc-ur-cell/: twelve gear-motor housings each receiving a cover and four screws, a FANUC LR Mate 200iD/7L line-tracking an infeed belt and a UR5e with a camera station.
@@ -18,5 +25,7 @@ First tagged release of the FANUC + UR5e assembly cell digital twin as published
   provenance; Dependabot for actions and npm.
 - `SECURITY.md`, `CONTRIBUTING.md` and this changelog.
 
-[Unreleased]: https://github.com/sergiudanstan/fanuc-ur-cell/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/sergiudanstan/fanuc-ur-cell/compare/v0.1.1...HEAD
 [0.1.0]: https://github.com/sergiudanstan/fanuc-ur-cell/releases/tag/v0.1.0
+
+[0.1.1]: https://github.com/sergiudanstan/fanuc-ur-cell/compare/v0.1.0...v0.1.1
